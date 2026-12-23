@@ -334,6 +334,18 @@ article a:hover {
     }
 }
 
+/* cardápio */
+
+section.banner_cardapio {
+    background: url("../imagens/") left center no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 50px;
+    padding-left: 150px;
+}
+
 aside.sobre {
     background-color: var(--marrom-chocolate);
     display: flex;
@@ -481,4 +493,3 @@ footer a:hover {
         font-size: 0.6em;
         text-align: center;
     }
-}
