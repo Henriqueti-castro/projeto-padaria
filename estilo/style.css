@@ -262,7 +262,7 @@ section.cards_paes div.nossos {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 20px;
+    gap: 0px;
     margin-top: 40px;
     padding-top: 10px;
     padding-bottom: 10px;
@@ -274,7 +274,7 @@ div.nossos article.card_posicao {
     align-items: center;
     flex-direction: column;
     gap: 10px;
-    width: 400px;
+    width: 390px;
 }
 
 article.card_posicao h4 {
