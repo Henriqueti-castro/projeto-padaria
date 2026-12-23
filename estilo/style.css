@@ -259,7 +259,6 @@ section.cards_paes p {
 }
 
 section.cards_paes div.nossos {
-    
     display: flex;
     align-items: center;
     justify-content: center;
@@ -270,7 +269,6 @@ section.cards_paes div.nossos {
 }
 
 div.nossos article.card_posicao {
-    background-color: green;
     display: flex;
     justify-content: center;
     align-items: center;
