@@ -259,7 +259,7 @@ section.cards_paes p {
 }
 
 section.cards_paes div.nossos {
-    background-color: red;
+    
     display: flex;
     align-items: center;
     justify-content: center;
