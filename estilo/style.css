@@ -303,6 +303,7 @@ article.card_posicao a {
 
 article a:hover {
     background-color: var(--marrom-escuro);
+    text-decoration: underline;
 }
 
 @media (max-width: 800px) {
