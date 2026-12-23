@@ -259,19 +259,24 @@ section.cards_paes p {
 }
 
 section.cards_paes div.nossos {
+    background-color: red;
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 20px;
-    margin-top: 50px;
+    margin-top: 40px;
+    padding-top: 10px;
+    padding-bottom: 10px;
 }
 
 div.nossos article.card_posicao {
+    background-color: green;
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
     gap: 10px;
+    width: 400px;
 }
 
 article.card_posicao h4 {
