@@ -337,7 +337,7 @@ article a:hover {
 /* cardápio */
 
 section.banner_cardapio {
-    background: url("../imagens/") left center no-repeat;
+    background: url("../cardapio/banner_cardapio/banner_cardapio.jpg") left center no-repeat;
     background-size: cover;
     display: flex;
     align-items: center;
