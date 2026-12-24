@@ -400,6 +400,18 @@ div.container_card article.produto_card {
     border: 1px solid var(--marrom-chocolate);
 }
 
+article.produto_card article.produto_valor {
+    display: flex;
+    padding: 10px;
+}
+
+article.produto_valor p {
+    color: var(--marrom-chocolate);
+    font-family: var(--font-lato);
+    font-weight: 900;
+    font-size: 1.3em;
+}
+
 aside.sobre {
     background-color: var(--marrom-chocolate);
     display: flex;
