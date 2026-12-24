@@ -381,6 +381,25 @@ section.cardapio_categoria p {
     font-family: var(--font-lato);
 }
 
+section.cardapio_categoria div.container_card {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+div.container_card article.produto_desc {
+    padding: 10px;
+    border: 1px solid var(--marrom-chocolate);
+}
+
+div.container_card article.produto_card {
+    display: block;
+    width: 450px;
+    height: 300px;
+    border-radius: 10px;
+    border: 1px solid var(--marrom-chocolate);
+}
+
 aside.sobre {
     background-color: var(--marrom-chocolate);
     display: flex;
