@@ -366,6 +366,21 @@ div.confira p {
     font-size: 1.3em;
 }
 
+section.cardapio_categoria {
+    padding: 50px;
+    padding-left: 100px;
+}
+
+section.cardapio_categoria h3 {
+    color: var(--marrom-escuro);
+    font-family: var(--font-playfair);
+    font-size: 2em;
+}
+
+section.cardapio_categoria p {
+    font-family: var(--font-lato);
+}
+
 aside.sobre {
     background-color: var(--marrom-chocolate);
     display: flex;
