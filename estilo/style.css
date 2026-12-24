@@ -412,6 +412,18 @@ article.produto_valor p {
     font-size: 1.3em;
 }
 
+article.produto_valor a {
+    color: var(--branco);
+    background-color: var(--marrom-chocolate);
+    font-family: var(--font-lato);
+    text-decoration: none;
+    text-transform: uppercase;
+    border-radius: 5px;
+    padding: 10px;
+    margin-left: auto;
+
+}
+
 aside.sobre {
     background-color: var(--marrom-chocolate);
     display: flex;
