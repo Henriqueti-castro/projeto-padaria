@@ -405,6 +405,14 @@ section.cardapio_categoria p {
     section.cardapio_categoria {
         padding: 25px;
     }
+
+    section.cardapio_categoria h3 {
+        font-size: 1.2em;
+    }
+
+    section.cardapio_categoria p {
+        font-size: 0.8em;
+    }
 }
 
 section.cardapio_categoria div.container_card {
