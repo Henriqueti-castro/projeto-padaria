@@ -379,6 +379,10 @@ div.confira p {
     div.confira h2 {
         font-size: 1.2em;
     }
+
+    div.confira p {
+        font-size: 0.8em;
+    }
 }
 
 section.cardapio_categoria {
