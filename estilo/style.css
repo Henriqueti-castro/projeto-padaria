@@ -366,6 +366,13 @@ div.confira p {
     font-size: 1.3em;
 }
 
+@media (max-width: 800px) {
+    section.banner_cardapio {
+        padding: 25px;
+        padding-left: 15px;
+    }
+}
+
 section.cardapio_categoria {
     padding: 50px;
     padding-left: 50px;
@@ -387,7 +394,6 @@ section.cardapio_categoria div.container_card {
     gap: 20px;
     margin-top: 10px;
     padding-top: 25px;
-    
 }
 
 div.container_card article.produto_desc {
