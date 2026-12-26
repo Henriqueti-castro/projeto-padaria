@@ -375,6 +375,10 @@ div.confira p {
     section.banner_cardapio div.confira {
         gap: 0px;
     }
+
+    div.confira h2 {
+        font-size: 1.2em;
+    }
 }
 
 section.cardapio_categoria {
