@@ -401,6 +401,12 @@ section.cardapio_categoria p {
     font-family: var(--font-lato);
 }
 
+@media (max-width: 800px) {
+    section.cardapio_categoria {
+        padding: 25px;
+    }
+}
+
 section.cardapio_categoria div.container_card {
     display: flex;
     justify-content: center;
