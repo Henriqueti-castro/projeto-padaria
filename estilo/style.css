@@ -416,7 +416,6 @@ section.cardapio_categoria p {
 }
 
 section.cardapio_categoria div.container_card {
-    background-color: green;
     display: flex;
     justify-content: center;
     gap: 20px;
@@ -507,6 +506,7 @@ article.produto_valor a:hover {
 
     div.container_card article.produto_card {
         width: 160px;
+        height: 250px;
     }
 }
 
