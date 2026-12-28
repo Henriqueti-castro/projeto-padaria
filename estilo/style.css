@@ -416,6 +416,7 @@ section.cardapio_categoria p {
 }
 
 section.cardapio_categoria div.container_card {
+    background-color: green;
     display: flex;
     justify-content: center;
     gap: 20px;
@@ -485,6 +486,28 @@ article.produto_valor a {
 article.produto_valor a:hover {
     text-decoration: underline;
     transform: translate(0px, -5px);
+}
+
+@media (max-width: 800px) {
+    div.container_card div.container_linha {
+        display: flex;
+        justify-content: center;
+    }
+    section.cardapio_categoria div.container_card {
+        flex-wrap: wrap;
+    }
+
+    div.container_card article.produto_desc {
+        padding: 5px;
+    }
+
+    article.produto_desc h4 {
+        font-size: 0.9em;
+    }
+
+    div.container_card article.produto_card {
+        width: 160px;
+    }
 }
 
 
