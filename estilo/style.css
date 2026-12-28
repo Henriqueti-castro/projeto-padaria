@@ -508,6 +508,14 @@ article.produto_valor a:hover {
         width: 160px;
         height: 250px;
     }
+
+    article.produto_card article.produto_valor {
+        padding: 5px;
+    }
+
+    article.produto_valor p {
+        font-size: 0.9em;
+    }
 }
 
 
