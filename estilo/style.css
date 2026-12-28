@@ -406,6 +406,7 @@ section.cardapio_categoria p {
         display: flex;
         gap: 15px;
         justify-content: center;
+        margin-bottom: 20px;
     }
 
     section.cardapio_categoria {
