@@ -519,7 +519,7 @@ article.produto_valor a:hover {
     }
 
     article.produto_desc p {
-        text-align: left;
+        font-size: 0.7em;
     }
 
     div.container_card article.produto_card {
