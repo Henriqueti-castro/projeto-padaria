@@ -510,7 +510,6 @@ article.produto_valor a:hover {
     }
 
     div.container_card article.produto_desc {
-        border: 1px solid green;
         padding: 5px;
     }
 
@@ -528,7 +527,6 @@ article.produto_valor a:hover {
     }
 
     article.produto_card article.produto_valor {
-        border: 1px solid red;
         padding: 5px;
         margin-top: auto;
     }
