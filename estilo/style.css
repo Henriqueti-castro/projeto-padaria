@@ -453,6 +453,7 @@ article.produto_desc p {
 }
 
 div.container_card article.produto_card {
+    position: relative;
     display: block;
     width: 450px;
     min-width: 120px;
@@ -468,6 +469,7 @@ article.produto_card:hover {
 }
 
 article.produto_card img {
+    width: 100%;
     border-top-left-radius: 10px;
     border-top-right-radius: 10px;
 }
