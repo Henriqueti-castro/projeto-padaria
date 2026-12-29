@@ -475,6 +475,7 @@ article.produto_card img {
 
 article.produto_card article.produto_valor {
     display: flex;
+    align-items: center;
     padding: 10px;
 }
 
@@ -509,11 +510,16 @@ article.produto_valor a:hover {
     }
 
     div.container_card article.produto_desc {
+        border: 1px solid green;
         padding: 5px;
     }
 
     article.produto_desc h4 {
         font-size: 0.9em;
+    }
+
+    article.produto_desc p {
+        text-align: left;
     }
 
     div.container_card article.produto_card {
@@ -522,7 +528,9 @@ article.produto_valor a:hover {
     }
 
     article.produto_card article.produto_valor {
+        border: 1px solid red;
         padding: 5px;
+        margin-top: auto;
     }
 
     article.produto_valor p {
